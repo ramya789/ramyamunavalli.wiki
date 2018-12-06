@@ -32,6 +32,30 @@ Preethi baligar
 4. designs
 ## Pair Wise Comparison Chart
 
+![slide1](https://user-images.githubusercontent.com/42547069/49571339-fa840c00-f95e-11e8-8405-43efbfe742b5.JPG)
+### As we can see safety has scored the higest ,so it is given the most preference,so it is very  important for a designer to design a machine which is safe for the user to use by the table  describing order of priority goes like safety, user friendly, designs cost
+## Problem definition version 1.1
+design a robot to make a sand art to use , user friendly ,makes designs and has a moderate cost in the range of rupees 4000to5000
+## LIST 0F CONSTRAINTS
+1. Provide at least 3 designs
+2. weight should be less
+3. dimensions of the robot should be
+* lenght in the range of 40 -50 cm
+* width in the range 0f 30 - 45 cm
+* height in the range of 25 - 30 cm
+## Problem definition version 1.2
+design a machine to make a sand art safe to use ,user friendly for any age group above 7 years.Makes at 
+least 3 designs .It should weigh within 5kg should have dimensions lenght should be 40 -50 cm height should be 25-30 cm width should be 30 -45 cm must cost moderate with  the range of 4000-5000
+## LIST OF FUNCTIONS
+1. It should be controlled by many means 
+2. the user must be able to choose from the 3 designs of the robot
+## PROBLEM DEFINITION VERSION 1.3:
+design a robot to make a sand art which is safe to use ,user friendly for any age group above 7 years
+makes at least 3 designs where in the user decides which design to choose from it can be controlled by many means .it should produce one sand art in 30 s to 5 min .it should weigh less and should have demenssions lenght 40-50 cm width 30-45
+height 25-30 cm and must cost moderate with range of 4000-5000
+
+
+
 
 
 
