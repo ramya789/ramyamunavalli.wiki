@@ -20,3 +20,5 @@ Preethi baligar
 ## The objectives constraints and functions
 ![slide1](https://user-images.githubusercontent.com/42547069/49567798-c9064300-f954-11e8-9be2-458e4026d04f.JPG)
 ## Requrirements of the clients
+(https://user-images.githubusercontent.com/42547069/49568962-92322c00-f958-11e8-89a3-64bc01b4ada1.JP![]([slide1](https://user-images.githubusercontent.com/42547069/49568962-92322c00-f958-11e8-89a3-64bc01b4ada1.JPG))G)
+
