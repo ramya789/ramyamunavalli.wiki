@@ -10,7 +10,10 @@
 ![whatsapp image 2018-12-06 at 12 26 51 pm](https://user-images.githubusercontent.com/42547069/49590111-05579480-f991-11e8-8ae7-147912f978f4.jpeg)
 
 
+
+
 planing phase
+
 
 
 
