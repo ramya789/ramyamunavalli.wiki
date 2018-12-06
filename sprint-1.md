@@ -1,11 +1,15 @@
 # Sprint 1
-## 3D model and drawing of the sub system 1(ie base)
-![whatsapp image 2018-12-06 at 12 21 07 pm](https://user-images.githubusercontent.com/42547069/49588579-1a322900-f98d-11e8-9a3c-ad8f15fef36f.jpeg)
 ## buliding phase
 
 ![whatsapp image 2018-12-06 at 12 26 52 pm](https://user-images.githubusercontent.com/42547069/49589930-9c701c80-f990-11e8-85b0-48134548eabf.jpeg)
 
 ![whatsapp image 2018-12-06 at 12 26 51 pm](https://user-images.githubusercontent.com/42547069/49590111-05579480-f991-11e8-8ae7-147912f978f4.jpeg)
+
+
+
+![whatsapp image 2018-12-06 at 12 26 51 pm](https://user-images.githubusercontent.com/42547069/49590111-05579480-f991-11e8-8ae7-147912f978f4.jpeg)
+## building phase
+
 
 
 
