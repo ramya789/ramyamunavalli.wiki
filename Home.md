@@ -20,4 +20,7 @@ Preethi baligar
 ## The objectives constraints and functions
 ![slide1](https://user-images.githubusercontent.com/42547069/49567798-c9064300-f954-11e8-9be2-458e4026d04f.JPG)
 ## Requrirements of the clients
-
+![slide1](https://user-images.githubusercontent.com/42547069/49569181-39af5e80-f959-11e8-8637-0e76ce545061.JPG)
+## Table 2 Answers
+### where o is the opbjective  c is the constraints F is the functions
+## List of oblectives
