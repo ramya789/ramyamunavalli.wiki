@@ -25,5 +25,12 @@ Preethi baligar
 ### where o is the opbjective  c is the constraints F is the functions
 ## List of oblectives
 ![slide2](https://user-images.githubusercontent.com/42547069/49569613-6ca62200-f95a-11e8-939a-4a3fd0087372.JPG)
+## List of prioritized objectives
+1. safety
+2. user friendly
+3. cost
+4. designs
+## Pair Wise Comparison Chart
+
 
 
