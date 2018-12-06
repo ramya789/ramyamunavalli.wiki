@@ -1,0 +1,4 @@
+
+# Abstract
+AS per our need statement ,we are required to make sand art drawing robo based on the  size it  made of  base with wood on top  it  its attached with two acrylic sheet  with two holes of 8mm through the hole two rodes are passed in that one rod is hallow tube and another one threaded rod  and again the same acrylic sheet  consists four holes in the back which is used to fix stepper motors as same on the other side. As top of this there comes same structure as a base base runs the top structure with screw mechanism which moves it front and backward on this comes another block which consists of servo motor and the servo motor is attached with pen which moves up and down to draw a design
+Under the testing phase   the effectiveness (ie how will the machine draws the designs ) the machine is quite reliable since its design is sample ,easy to ,handle ,light weight and  cost effective as well.
