@@ -1,5 +1,5 @@
 # Sprint 1
-## buliding phase
+## planning phase
 
 ![whatsapp image 2018-12-06 at 12 26 52 pm](https://user-images.githubusercontent.com/42547069/49589930-9c701c80-f990-11e8-85b0-48134548eabf.jpeg)
 
@@ -12,7 +12,8 @@
 
 
 
-## planing phase
+## buliding phase
+ 
 
 
 ![whatsapp image 2018-12-06 at 12 21 07 pm](https://user-images.githubusercontent.com/42547069/49592039-1c4cb580-f996-11e8-9029-81283a32af02.jpeg)
